@@ -1,0 +1,15 @@
+{
+  "name": "fs_video_puppet",
+  "version": "1.0.0",
+  "description": "Automates refreshing/clearing FS video preview",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "test"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "^24.26.1"
+  }
+}
